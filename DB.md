@@ -21,7 +21,6 @@ erDiagram
         int id PK "プライマリキー"
         int user_id FK "usersテーブルの外部キー"
         string name "スタッフの名前"
-        string department "部署"
     }
     SUBJECT ||--o{ SUBMISSION : contains
     STAFF ||--o{ SUBJECT : creates
