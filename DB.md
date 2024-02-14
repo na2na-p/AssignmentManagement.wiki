@@ -27,7 +27,7 @@ erDiagram
     STUDENT ||--o{ SUBMISSION : submits
     SUBJECT {
         string id PK "UUIDv7 プライマリキー"
-        int assignment_number "課題No."
+        int number "課題No."
         string title "課題主題"
         string code "科目記号"
         string description "課題の説明"
