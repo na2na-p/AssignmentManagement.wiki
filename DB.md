@@ -42,7 +42,6 @@ erDiagram
         string subject_id FK "subjectsテーブルの外部キー, UUIDv7, NotNull"
         string student_id FK "studentsテーブルの外部キー, UUIDv7, NotNull"
         datetime submitted_at "提出日時, NotNull"
-        string content "提出内容, NotNull"
     }
 
 ```
