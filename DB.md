@@ -17,7 +17,7 @@ erDiagram
         string name "学生の名前, NotNull"
         string student_number "学籍番号, NotNull"
         string class_id "クラス記号, NotNull"
-        string selected_class_id "選択したクラス記号, NotNull"
+        string selected_class_id "選択したクラス記号"
         boolean has_manager_role "マネージャーロールがあるかどうか, NotNull"
     }
     STAFF {
