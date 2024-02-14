@@ -12,11 +12,11 @@ erDiagram
     STUDENT {
         string id PK "UUIDv7 プライマリキー, NotNull"
         string user_id FK "usersテーブルの外部キー, UUIDv7, NotNull"
+        string staff_id FK "担任Staffのid, UUIDv7, NotNull"
         string name "学生の名前, NotNull"
         string student_number "学籍番号, NotNull"
         string class_id "クラス記号, NotNull"
         string selected_class_id "選択したクラス記号, NotNull"
-        string staff_id FK "担任Staffのid, UUIDv7, NotNull"
         boolean has_manager_role "マネージャーロールがあるかどうか, NotNull"
     }
     STAFF {
