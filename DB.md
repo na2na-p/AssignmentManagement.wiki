@@ -13,7 +13,8 @@ erDiagram
         int id PK "プライマリキー"
         int user_id FK "usersテーブルの外部キー"
         string name "学生の名前"
-        string grade "学年"
+        string student_number "学籍番号"
+        string class_id "クラス記号"
         boolean has_manager_role "マネージャーロールがあるかどうか"
     }
     STAFF {
@@ -27,7 +28,9 @@ erDiagram
     STUDENT ||--o{ SUBMISSION : submits
     SUBJECT {
         int id PK "プライマリキー"
-        string title "課題のタイトル"
+        int assignment_number "課題No."
+        string title "課題主題"
+        string code　"科目記号"
         string description "課題の説明"
         int created_by FK "課題を作成したスタッフのID"
         datetime deadline "課題の締め切り日時"
