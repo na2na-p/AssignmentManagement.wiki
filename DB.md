@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
     USER ||--o{ STUDENT : "is"
     USER ||--o{ STAFF : "is"
@@ -44,3 +45,4 @@ erDiagram
         datetime submitted_at "提出日時"
         string content "提出内容"
     }
+```
