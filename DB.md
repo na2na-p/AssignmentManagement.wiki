@@ -15,6 +15,7 @@ erDiagram
         string name "学生の名前"
         string student_number "学籍番号"
         string class_id "クラス記号"
+        string selected_class_id "クラス記号"
         boolean has_manager_role "マネージャーロールがあるかどうか"
     }
     STAFF {
