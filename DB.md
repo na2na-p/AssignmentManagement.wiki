@@ -1,4 +1,3 @@
-User
 ```mermaid
 erDiagram
     USER ||--o{ STUDENT : "is"
